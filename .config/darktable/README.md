@@ -3,6 +3,7 @@
 ## general
 
 `theme`: `darktable-elegant-highcontrast`
+
 `use system font size`: True
 
 ## lighttable
@@ -12,6 +13,7 @@
 ## processing
 
 `auto-apply pixel workflow defaults`: `scene-referred (AgX)`
+
 `activate OpenCL support`: True
 
 ## storage

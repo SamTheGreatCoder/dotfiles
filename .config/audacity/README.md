@@ -3,4 +3,5 @@
 ## Interface
 
 `Theme`: `Dark`
-`Meter dB range: `-145 dB`
+
+`Meter dB range:` `-145 dB`

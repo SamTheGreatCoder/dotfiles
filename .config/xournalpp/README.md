@@ -11,6 +11,7 @@
 ### View/Performance
 
 `Pre-load pages before`: `1`
+
 `Pre-load pages after`: `1`
 
 ### Drawing Area/PDF Cache
