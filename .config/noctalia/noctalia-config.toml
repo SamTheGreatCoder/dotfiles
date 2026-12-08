@@ -1,0 +1,55 @@
+[bar.default]
+background_opacity = 0.75
+end = [ "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "session" ]
+margin_ends = 0
+radius = 0
+start = [ "launcher", "audio_visualizer", "media", "workspaces" ]
+
+[brightness]
+enable_ddcutil = true
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+
+[nightlight]
+enabled = true
+temperature_night = 4500
+
+[plugins]
+enabled = [ "nzlov/daily-wallpaper" ]
+
+[shell]
+clipboard_history_max_entries = 2000
+font_family = "Terminus"
+polkit_agent = true
+telemetry_enabled = true
+
+    [shell.launcher]
+    show_app_actions = true
+
+    [shell.panel]
+    launcher_placement = "attached"
+    open_near_click_control_center = true
+    open_near_click_launcher = true
+    open_near_click_session = true
+    polkit_placement = "attached"
+
+    [shell.screenshot]
+    show_cursor = true
+
+[system.monitor]
+gpu_poll_seconds = 2
+
+[theme]
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "kcolorscheme", "niri", "qt" ]
+
+[weather]
+unit = "imperial"
