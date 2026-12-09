@@ -1,9 +1,22 @@
 [bar.default]
 background_opacity = 0.75
-end = [ "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "session" ]
+center = [ "clock", "spacer_2", "cpu", "ram", "sysmon" ]
+end = [
+    "tray",
+    "privacy",
+    "clipboard",
+    "brightness",
+    "network",
+    "bluetooth",
+    "volume",
+    "input_volume",
+    "battery",
+    "notifications",
+    "session"
+]
 margin_ends = 0
 radius = 0
-start = [ "launcher", "audio_visualizer", "media", "workspaces" ]
+start = [ "workspaces", "audio_visualizer", "media" ]
 
 [brightness]
 enable_ddcutil = true
@@ -53,3 +66,52 @@ wallpaper_scheme = "m3-tonal-spot"
 
 [weather]
 unit = "imperial"
+[widget.audio_visualizer]
+color_2 = "tertiary"
+show_wave = true
+
+[widget.battery]
+hide_when_full = true
+label_content = "time"
+
+[widget.bluetooth]
+hide_when_adapter_off = true
+
+[widget.clock]
+format = "{:%m/%d} {:%-I:%M %p}"
+
+[widget.cpu]
+show_cpu_cores = true
+show_glyph = false
+show_value = false
+
+[widget.input_volume]
+hide_when_inactive = true
+
+[widget.media]
+hide_when_no_media = true
+title_scroll = "on_hover"
+
+[widget.network]
+vpn_status = "both"
+
+[widget.notifications]
+hide_when_no_unread = true
+
+[widget.privacy]
+hide_inactive = true
+
+[widget.ram]
+show_glyph = false
+show_value = false
+
+[widget.spacer_2]
+type = "spacer"
+
+[widget.sysmon]
+show_glyph = false
+show_value = false
+stat = "swap_pct"
+
+[widget.workspaces]
+hide_when_empty = true
